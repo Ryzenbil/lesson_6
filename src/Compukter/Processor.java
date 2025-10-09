@@ -1,3 +1,5 @@
+package Compukter;
+
 public class Processor {
     private final double frequency;
     private final int cores;

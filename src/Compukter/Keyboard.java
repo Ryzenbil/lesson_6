@@ -1,3 +1,5 @@
+package Compukter;
+
 public class Keyboard {
     private final String type;
     private final boolean backlight;

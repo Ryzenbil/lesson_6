@@ -1,3 +1,5 @@
+package Compukter;
+
 public class Storage {
     private final String type;
     private final int volume;

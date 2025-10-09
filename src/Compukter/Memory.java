@@ -1,3 +1,5 @@
+package Compukter;
+
 public class Memory {
     private final String type;
     private final int volume;

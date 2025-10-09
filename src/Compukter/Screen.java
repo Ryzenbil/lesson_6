@@ -1,3 +1,5 @@
+package Compukter;
+
 public class Screen {
     private final double diagonal;
     private final String type;
